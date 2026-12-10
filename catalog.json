@@ -3,44 +3,53 @@
     {
       "id": "aurora-clicker",
       "name": "Clicker",
-      "version": "1.3.0",
-      "icon": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.7.0/clicker.png",
+      "version": "1.3.1",
+      "icon": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/clicker.png",
       "files": {
-        "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.7.0/Clicker-1.3.0-win-x64.exe", "name": "Clicker.exe", "sha256": "DD4ABAC4ABB207FF503008B7BD7E2A5EC605A1A728B82F3CED91356D70F4BFCD", "size": 21847600 }
+        "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/Clicker-1.3.1-win-x64.exe", "name": "Clicker.exe", "sha256": "9BA391B068CE35EC00D4960A22A9C2DD06174F40492609496BFE95793CAD1F60", "size": 21849206 }
       }
     },
     {
       "id": "aurora-alarm",
       "name": "Alarm",
-      "version": "1.3.0",
-      "icon": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.7.0/alarm.png",
+      "version": "1.4.0",
+      "icon": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/alarm.png",
       "files": {
-        "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.7.0/Alarm-1.3.0-win-x64.exe", "name": "Alarm.exe", "sha256": "962371EC654DDEC8758C62A8E91E9E5BC8453DB4B87D408935B198FBA3F28034", "size": 22611097 }
+        "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/Alarm-1.4.0-win-x64.exe", "name": "Alarm.exe", "sha256": "6F67E561EE845C7C2DC93A8D219CEE848A20DAFE97CD1BD79381194E955BA437", "size": 22618219 }
       }
     },
     {
       "id": "life-manager",
       "name": "Life Manager",
       "version": "1.3.0",
-      "icon": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.7.0/life-manager.png",
+      "icon": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/life-manager.png",
       "files": {
-        "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.7.0/LifeManager-1.3.0-win-x64.exe", "name": "LifeManager.exe", "sha256": "83E10B62B3787A0B5F43486D0CB9A188DA896D75D3F9FB193C25F56B3880CCA4", "size": 21638267 }
+        "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/LifeManager-1.3.0-win-x64.exe", "name": "LifeManager.exe", "sha256": "EB2169F572687BCE763EB4D8E00650ABE828E6B0550FFFBF9C283FAF767AAC3A", "size": 21639226 }
       }
     },
     {
       "id": "music-player",
       "name": "Music Player",
-      "version": "2.0.0",
-      "icon": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.7.0/music-player.png",
+      "version": "2.0.1",
+      "icon": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/music-player.png",
       "files": {
-        "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.7.0/MusicPlayer-2.0.0-win-x64.exe", "name": "MusicPlayer.exe", "sha256": "FB3B8E93EDEC50E23C83BD3B6C708423EFC9DBBD8B9091D6FA7D5CBF422460F4", "size": 21977676 }
+        "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/MusicPlayer-2.0.1-win-x64.exe", "name": "MusicPlayer.exe", "sha256": "4D75DBC6B8819176F8D6B243CF775CCB6447887E6374B7B702CC6E2457898162", "size": 21977935 }
+      }
+    },
+    {
+      "id": "songs-manager",
+      "name": "Songs Manager",
+      "version": "1.0.0",
+      "icon": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/songs-manager.png",
+      "files": {
+        "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/SongsManager-1.0.0-win-x64.exe", "name": "SongsManager.exe", "sha256": "0515580B49EE6210625E4997C18D0CA2FE678BEFFC962B749CA4B498A2AB7D9B", "size": 21598222 }
       }
     }
   ],
   "hub": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "files": {
-      "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.7.0/AuroraHub-Setup.exe", "name": "AuroraHub-Setup.exe", "sha256": "165382E5266038E3C16500224936F00D574FE7CFDE9496233CA5C613ABCE3DDA", "size": 22282427 }
+      "win-x64": { "url": "https://github.com/AlvaroWRP/aurora-hub-releases/releases/download/v1.8.0/AuroraHub-Setup.exe", "name": "AuroraHub-Setup.exe", "sha256": "9A61DE09C8C1DF67E6EFE1903CD90707E33DAF39317EE301823EA331E9589493", "size": 22278787 }
     }
   }
 }
